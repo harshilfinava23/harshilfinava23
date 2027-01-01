@@ -2,7 +2,7 @@
   <tr>
     <td width="230" align="center" valign="middle">
       <a href="https://harshilfinava.vercel.app">
-        <img src="./harshil-dots.png" width="210" alt="Harshil Finava — Full-Stack Software Developer" />
+        <img src="./harshil-dots-color.png" width="210" alt="Harshil Finava — Software Developer" />
       </a>
     </td>
     <td align="left" valign="middle">
@@ -74,9 +74,7 @@ const harshil = {
 <div align="center">
 
 <img height="158" src="https://github-readme-streak-stats.herokuapp.com/?user=harshilfinava23&theme=dark&background=0c0a09&border=292524&stroke=ff6a1a&ring=ff6a1a&fire=ff6a1a&currStreakLabel=fafaf9&sideLabels=a8a29e&dates=78716c&hide_border=false" alt="Harshil's GitHub Streak" />
-<img height="158" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshilfinava23&layout=compact&bg_color=0c0a09&border_color=292524&title_color=ff6a1a&text_color=fafaf9&langs_count=6" alt="Top Languages" />
-
-<br/><br/>
+<img height="158" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=harshilfinava23&theme=github_dark" alt="Repos per Language" />
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=harshilfinava23&bg_color=0c0a09&color=a8a29e&line=ff6a1a&point=fafaf9&area=true&area_color=ff6a1a&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution Graph" />
 
