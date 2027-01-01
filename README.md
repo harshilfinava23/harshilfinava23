@@ -54,8 +54,6 @@ const harshil = {
 | **01** | **Repliq** | Multi-tenant AI DM & WhatsApp support SaaS with real-time inbox, RBAC portals & RAG replies | React · Node/Express · Socket.IO · MongoDB · Razorpay | [Live](https://repliqai.vercel.app) · [Case Study](https://harshilfinava.vercel.app/projects/repliq) |
 | **02** | **FinTrackPrime** | Factory finance ERP with Biometric PWA app lock, Karigar bulk logs, 1-tap PDF challans & CA P&L exports | Next.js · TypeScript · MongoDB · WebAuthn PWA | [Live](https://fintrackprime.vercel.app) · [Case Study](https://harshilfinava.vercel.app/projects/fintrackprime) |
 | **03** | **Sutraa House** | Bespoke 3D Virtual Runway couture store, Supabase admin panel, live Razorpay checkout & order tracker | Next.js · Supabase · Razorpay · 3D Motion | [Live](https://sutraahouse.vercel.app) · [Case Study](https://harshilfinava.vercel.app/projects/sutraahouse) |
-| **04** | **Robinson Nutra** | B2B nutraceutical OEM showcase — 3D depth effects, 42+ SKU matrix, 12 flavours & WhatsApp quoting | Next.js · React · 3D CSS & Motion · SEO | [Live](https://robinsonnutra.com) · [Case Study](https://harshilfinava.vercel.app/projects/robinson-nutra) |
-| **05** | **Creamson Foods** | 30-SKU responsive B2B food manufacturing site with flavour filters, macro specs & WhatsApp lead routing | HTML5 · CSS3 · JavaScript · Responsive SEO | [Live](https://creamsonfoods.com) · [Case Study](https://harshilfinava.vercel.app/projects/creamson-foods) |
 
 > Full case studies & live demos → **[harshilfinava.vercel.app/projects](https://harshilfinava.vercel.app/projects)**
 
